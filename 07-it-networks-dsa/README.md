@@ -8,6 +8,23 @@
 
 ## Part A: Computer Networks
 
+### Step-by-step topic lessons
+
+Read these in order when a topic is unfamiliar, then return to the MCQs:
+
+1. [Subnetting](Subnetting.md)
+2. [TCP connection and congestion control](TCP-Connection-and-Congestion-Control.md)
+3. [Ports and protocols](Ports-and-Protocols.md)
+4. [DNS and DHCP](DNS-and-DHCP.md)
+5. [Routing](Routing.md)
+6. [VLANs](VLANs.md)
+7. [CRC](CRC.md)
+8. [Hamming code](Hamming-Code.md)
+9. [Link utilization](Link-Utilization.md)
+10. [CSMA/CD vs CSMA/CA](CSMA-CD-vs-CSMA-CA.md)
+11. [IPsec and VPNs](IPsec-and-VPN.md)
+12. [PAT](PAT.md)
+
 ### OSI vs TCP/IP
 | OSI layer | PDU | Job | TCP/IP layer | Examples |
 |---|---|---|---|---|
