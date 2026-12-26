@@ -213,6 +213,20 @@ Secure variants: SMTPS 465, submission 587, IMAPS 993, POP3S 995.
 
 ## Part B: Data Structures and Algorithms
 
+### Step-by-step DSA lessons
+
+1. [Time complexity and recurrences](Time-Complexity.md) → retry **Q1–Q3**.
+2. [Linked lists](Linked-Lists.md) → retry **Q9–Q11**.
+3. [Binary trees, BSTs and AVL rotations](BST-and-AVL-Trees.md) → retry **Q12–Q16**.
+4. [Binary heaps](Binary-Heaps.md) → retry **Q17–Q19**.
+5. [Hashing and collisions](Hashing.md) → retry **Q20–Q21**.
+6. [Graphs and shortest paths](Graphs-and-Shortest-Paths.md) → retry **Q22–Q25**.
+7. [Minimum spanning trees, Prim's and Kruskal's](MST-Prim-and-Kruskal.md) → retry **Q26**.
+8. [Sorting and searching](Sorting-and-Searching.md) → retry **Q27–Q28**.
+9. [Dynamic programming and LCS](Dynamic-Programming-and-LCS.md) → retry **Q29–Q30**.
+
+Use the [DSA question sheet](dsa.md) with solutions closed. Explain each answer before checking it.
+
 ### Complexity
 - **Growth order**: 1 < log n < (log n)² < √n < n/log n < n < n log n < n² < n³ < 2ⁿ < n! < nⁿ.
 - **Master theorem** for T(n) = aT(n/b) + Θ(n^d):
